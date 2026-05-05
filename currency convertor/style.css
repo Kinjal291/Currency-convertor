@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10rem;
+    background-color:#a1d99b;
+}
+.container{
+    background-color: #e5f5e0;
+    text-align: center;
+    height: 400px;
+    width: 300px;
+    border: 2px solid black;
+}
+.from{
+
+height: 100px;
+width: 120px;
+font-size: 20px;
+text-align: left;
+border: 1px solid black;
+}
+.to{
+
+height: 100px;
+width: 120px;
+font-size: 20px;
+text-align: left;
+border: 1px solid black;
+}
+.amount{
+    margin-top: 10px;
+    margin-left: 20px;
+    text-align: left;
+    font-size: 20px;
+}
+.ft{
+    display: flex;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+img{
+    height: 40px;
+  margin-top: 12px;
+}
+select{
+      height: 30px;
+      font-size: 20px;
+margin-top: 1rem;
+
+margin-left: 5px;
+
+}
+h1{
+  border: 2px solid black;
+  text-decoration: underline;
+
+}
+.select-countainer{
+    display: flex;
+  
+}
+i{
+    margin-right: 6px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+.msg{
+    text-align: left;
+    margin-left: 20px;
+    margin-top: 10px;
+    font-size: 20px;
+}
+button{
+    margin-top: 20px;
+    width: 200px;
+    height: 26px;
+border-radius: 5px;
+}
+input{
+    height: 23px;
+    border-radius: 3px;
+margin-top: 5px;
+}
